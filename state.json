@@ -1,0 +1,77 @@
+{
+  "version": 9,
+  "files": {
+    "cli.py": {
+      "status": "skipped",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 2
+    },
+    "api_client.py": {
+      "status": "skipped",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 2
+    },
+    "favorites_manager.py": {
+      "status": "completed",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 1
+    },
+    "config.py": {
+      "status": "completed",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 1
+    },
+    "data_formatter.py": {
+      "status": "completed",
+      "attempts": 0,
+      "last_error": null,
+      "failures": 1
+    },
+    "geocoder.py": {
+      "name": "geocoder.py",
+      "module": "utils",
+      "status": "completed",
+      "dependencies": [
+        "requests"
+      ],
+      "failures": 1
+    },
+    "history_manager.py": {
+      "name": "history_manager.py",
+      "module": "core",
+      "status": "completed",
+      "dependencies": [
+        "json",
+        "os"
+      ],
+      "failures": 1
+    },
+    "cache_manager.py": {
+      "name": "cache_manager.py",
+      "module": "core",
+      "status": "skipped",
+      "dependencies": [
+        "json",
+        "os",
+        "datetime"
+      ],
+      "failures": 2
+    },
+    "export_manager.py": {
+      "name": "export_manager.py",
+      "module": "utils",
+      "status": "completed",
+      "dependencies": [
+        "csv",
+        "json",
+        "os"
+      ],
+      "failures": 1
+    }
+  },
+  "last_updated": "2026-05-14T17:10:39.147182"
+}
